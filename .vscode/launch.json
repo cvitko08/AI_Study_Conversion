@@ -1,0 +1,15 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "BRS API",
+      "type": "node-terminal",
+      "request": "launch",
+      "command": "dotnet run --project BRS_API/API/BRS_API.csproj",
+      "cwd": "${workspaceFolder}",
+      "env": {
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      }
+    }
+  ]
+}

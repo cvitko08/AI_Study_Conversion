@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("BRS_API")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+721d9e315bd465a3d04019873529950c3cbc2d19")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+95aec6af85832fb04856ecca3ee1f18cd1abcbc0")]
 [assembly: System.Reflection.AssemblyProductAttribute("BRS_API")]
 [assembly: System.Reflection.AssemblyTitleAttribute("BRS_API")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dotnet build BRS_API/BRS_API.csproj)",
+      "Bash(dotnet test BRS_API.Tests/BRS_API.Tests.csproj --verbosity normal)",
+      "Bash(dotnet test BRS_API.Tests/BRS_API.Tests.csproj --verbosity detailed)"
+    ]
+  }
+}

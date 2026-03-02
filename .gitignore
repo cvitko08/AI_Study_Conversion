@@ -1,0 +1,100 @@
+# ==============================================================================
+# .NET / C# / ASP.NET Core
+# ==============================================================================
+## Build results
+bin/
+obj/
+[Bb]uild/
+[Dd]ebug/
+[Rr]elease/
+
+## Visual Studio folder
+.vs/
+
+## Visual Studio Code
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+## Rider
+.idea/
+*.sln.iml
+
+## User-specific files
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.userprefs
+
+## Test results
+TestResults/
+[Tt]est[Rr]esults/
+[Tt]est[Rr]esult*/
+[Bb]uild[Ll]og.*
+
+## Publish
+[Pp]ublish/
+[Pp]ublished/
+
+## AppSettings
+appsettings.Development.json
+appsettings.*.json
+!appsettings.json
+!appsettings.Production.json
+
+# ==============================================================================
+# Node.js / React SPA
+# ==============================================================================
+## Dependency directories
+node_modules/
+jspm_packages/
+
+## Build outputs
+build/
+dist/
+.next/
+.nuxt/
+
+## Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+.pnpm-debug.log*
+
+## Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+## Optional npm cache directory
+.npm
+
+## Optional eslint cache
+.eslintcache
+
+## Optional stylelint cache
+.stylelintcache
+
+## Parcel/Vite/Webpack caches
+.parcel-cache
+.cache
+.vite
+
+# ==============================================================================
+# OS Files
+# ==============================================================================
+Thumbs.db
+ehthumbs.db
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
