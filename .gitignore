@@ -1,100 +1,83 @@
-# ==============================================================================
-# .NET / C# / ASP.NET Core
-# ==============================================================================
-## Build results
-bin/
-obj/
-[Bb]uild/
+# =========================
+# .NET / C#
+# =========================
+[Bb]in/
+[Oo]bj/
 [Dd]ebug/
 [Rr]elease/
-
-## Visual Studio folder
-.vs/
-
-## Visual Studio Code
-.vscode/*
-!.vscode/settings.json
-!.vscode/tasks.json
-!.vscode/launch.json
-!.vscode/extensions.json
-
-## Rider
-.idea/
-*.sln.iml
-
-## User-specific files
-*.rsuser
+*.dll
+*.exe
+*.pdb
+*.cache
 *.suo
 *.user
 *.userosscache
 *.sln.docstates
+*.nupkg
+*.snupkg
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# NuGet
+**/packages/
+*.nuget.props
+*.nuget.targets
+
+# Visual Studio
+.vs/
+*.rsuser
+*.sln.docstates
+launchSettings.json
+
+# User-specific files
+*.suo
+*.user
 *.userprefs
+*.sln.docstates
 
-## Test results
-TestResults/
-[Tt]est[Rr]esults/
-[Tt]est[Rr]esult*/
-[Bb]uild[Ll]og.*
+# Build results
+[Dd]ebugPublic/
+[Rr]eleases/
+x64/
+x86/
+[Ww][Ii][Nn]32/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Ll]og/
+[Ll]ogs/
 
-## Publish
-[Pp]ublish/
-[Pp]ublished/
-
-## AppSettings
-appsettings.Development.json
-appsettings.*.json
-!appsettings.json
-!appsettings.Production.json
-
-# ==============================================================================
-# Node.js / React SPA
-# ==============================================================================
-## Dependency directories
+# =========================
+# React / TypeScript / Node
+# =========================
 node_modules/
-jspm_packages/
-
-## Build outputs
-build/
 dist/
-.next/
-.nuxt/
+build/
+*.tsbuildinfo
+.vite/
 
-## Logs
-logs
-*.log
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-lerna-debug.log*
-.pnpm-debug.log*
-
-## Environment variables
+# Environment files
 .env
 .env.local
 .env.development.local
 .env.test.local
 .env.production.local
 
-## Optional npm cache directory
-.npm
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
 
-## Optional eslint cache
-.eslintcache
+# Coverage
+coverage/
 
-## Optional stylelint cache
-.stylelintcache
-
-## Parcel/Vite/Webpack caches
-.parcel-cache
-.cache
-.vite
-
-# ==============================================================================
-# OS Files
-# ==============================================================================
-Thumbs.db
-ehthumbs.db
+# =========================
+# OS / Editor
+# =========================
 .DS_Store
-.AppleDouble
-.LSOverride
-Icon
+Thumbs.db
+*.swp
+*.swo
+*~

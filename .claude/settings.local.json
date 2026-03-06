@@ -3,7 +3,14 @@
     "allow": [
       "Bash(dotnet build BRS_API/BRS_API.csproj)",
       "Bash(dotnet test BRS_API.Tests/BRS_API.Tests.csproj --verbosity normal)",
-      "Bash(dotnet test BRS_API.Tests/BRS_API.Tests.csproj --verbosity detailed)"
+      "Bash(dotnet test BRS_API.Tests/BRS_API.Tests.csproj --verbosity detailed)",
+      "Bash(dotnet test BRS_API/BRS_API.Tests/BRS_API.Tests.csproj)",
+      "Bash(dotnet test BRS_API/BRS_API.Tests/BRS_API.Tests.csproj --filter \"FullyQualifiedName=BRS_API.Tests.Integration.AuthController.RefreshTests.Refresh_ValidToken_Returns200WithNewTokenPair\" -v detailed)",
+      "Bash(npm test -- --run)",
+      "Bash(npx tsc --noEmit)",
+      "Bash(npx shadcn@latest add table dialog tabs select popover command badge pagination skeleton tooltip --yes)",
+      "Bash(npx shadcn@latest add table dialog tabs select popover command badge pagination skeleton tooltip --yes --overwrite)"
     ]
-  }
+  },
+  "enabledPlugins": {}
 }

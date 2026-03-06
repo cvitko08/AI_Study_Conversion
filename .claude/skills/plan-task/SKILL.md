@@ -16,7 +16,7 @@ Additional context from the user: $ARGUMENTS
 
 Two markdown files saved to the appropriate `docs/plans/` folder:
 
-1. **`{Feature}_Implementation Plan.md`** — A detailed implementation plan document
+1. **`{Feature}_Implementation_Plan.md`** — A detailed implementation plan document
 2. **`{Feature}_Task.md`** — A checkbox task list for tracking execution
 
 Use the templates in [implementation-plan-template.md](implementation-plan-template.md) and [task-template.md](task-template.md) as your structural guide. Adapt sections as needed for the specific feature.
